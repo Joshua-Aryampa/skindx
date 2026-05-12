@@ -1,0 +1,2612 @@
+[
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-07T07:55:52.393044",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 1
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-07T08:24:58.949420",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 1
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-07T09:02:27.669911",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 1
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-07T09:13:43.681784",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 1
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-07T09:14:12.063580",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 2
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-08T07:15:42.337989",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 1
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-08T07:16:15.372853",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 2
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-08T07:16:38.302445",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 3
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-08T07:17:35.714799",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 4
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-08T07:17:54.765815",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 5
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-08T07:18:11.861648",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 6
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-08T07:18:48.960570",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 7
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-08T07:19:09.950568",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 8
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-08T07:19:29.677786",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 9
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-08T07:19:49.762725",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 10
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-08T07:31:15.840146",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 1
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-08T07:31:34.696245",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 2
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-08T07:31:55.052238",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 3
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-08T07:32:11.271850",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 4
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-08T07:32:26.419075",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 5
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-08T07:32:29.634202",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 6
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-08T07:32:48.691591",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 7
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-08T07:33:03.259027",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 8
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-08T07:33:23.418965",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 9
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-08T07:33:52.380076",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 10
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-08T07:49:00.985426",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 1
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-08T07:51:09.802432",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 2
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-08T07:51:32.074713",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 3
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-08T07:51:44.701298",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 4
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-08T07:52:03.160017",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 5
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-08T07:52:17.182582",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 6
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-08T07:52:29.242065",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 7
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-08T07:53:04.502661",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 8
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-08T07:53:31.732122",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 9
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-08T07:53:55.346125",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 10
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-08T07:55:09.294969",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 11
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-08T20:56:55.277863",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 1
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-08T20:57:24.762488",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 2
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-08T20:57:43.092539",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 3
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-08T20:58:17.336182",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 4
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-08T20:59:29.996112",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 5
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-08T20:59:56.032277",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 6
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-08T21:00:13.878806",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 7
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-08T21:00:37.608583",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 8
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-08T21:01:08.108151",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 9
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-08T21:01:38.711177",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 10
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-09T06:06:33.608454",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 1
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-09T06:06:50.043927",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 2
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-09T06:07:04.402368",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 3
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-09T06:07:17.763624",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 4
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-09T06:07:33.992415",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 5
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-09T06:07:51.729049",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 6
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-09T06:08:09.090811",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 7
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-09T06:08:24.718832",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 8
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-09T06:08:46.607625",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 9
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-09T06:09:00.021515",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 10
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-09T06:10:31.963805",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 11
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-09T06:21:08.109851",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 1
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-09T06:21:47.312599",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 2
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-09T06:22:12.445963",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 3
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-09T06:22:38.412918",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 4
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-09T06:22:58.731738",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 5
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-09T06:23:17.834123",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 6
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-09T06:23:51.356836",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 7
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-09T06:25:23.637931",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 8
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-09T06:25:41.906441",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 9
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-09T06:26:00.602220",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 10
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-09T06:56:50.247958",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 1
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-09T06:57:04.944503",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 2
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-09T06:57:19.447737",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 3
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-09T06:57:35.316480",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 4
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-09T06:57:55.205101",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 5
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-09T06:58:11.191483",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 6
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-09T06:58:25.843842",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 7
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-09T06:58:45.091426",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 8
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-09T06:59:02.984499",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 9
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-09T06:59:20.956461",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 10
+  },
+  {
+    "predicted_class": "Atopic Dermatitis Photos",
+    "confidence": 8.789999961853027,
+    "top5": [
+      {
+        "class": "Atopic Dermatitis Photos",
+        "probability": 8.789999961853027
+      },
+      {
+        "class": "Systemic Disease",
+        "probability": 7.070000171661377
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 6.75
+      },
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 6.46999979019165
+      },
+      {
+        "class": "Scabies Lyme Disease and other Infestations and Bites",
+        "probability": 6.139999866485596
+      }
+    ],
+    "timestamp": "2026-05-09T07:08:12.392307",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "prediction_number": 11
+  },
+  {
+    "predicted_class": "Atopic Dermatitis Photos",
+    "confidence": 6.900000095367432,
+    "top5": [
+      {
+        "class": "Atopic Dermatitis Photos",
+        "probability": 6.900000095367432
+      },
+      {
+        "class": "Herpes HPV and other STDs Photos",
+        "probability": 6.019999980926514
+      },
+      {
+        "class": "Scabies Lyme Disease and other Infestations and Bites",
+        "probability": 5.920000076293945
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 5.909999847412109
+      },
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 5.730000019073486
+      }
+    ],
+    "timestamp": "2026-05-09T15:02:19.724890",
+    "image_path": "translated\\tmp_input_cartoon.jpg",
+    "prediction_number": 1
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 7.119999885559082,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 7.119999885559082
+      },
+      {
+        "class": "Atopic Dermatitis Photos",
+        "probability": 7.039999961853027
+      },
+      {
+        "class": "Scabies Lyme Disease and other Infestations and Bites",
+        "probability": 6.710000038146973
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 6.269999980926514
+      },
+      {
+        "class": "Lupus and other Connective Tissue diseases",
+        "probability": 5.5
+      }
+    ],
+    "timestamp": "2026-05-11T23:33:41.438531",
+    "image_path": "translated\\tmp_input_avatar.jpg",
+    "prediction_number": 1
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 7.119999885559082,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 7.119999885559082
+      },
+      {
+        "class": "Atopic Dermatitis Photos",
+        "probability": 7.039999961853027
+      },
+      {
+        "class": "Scabies Lyme Disease and other Infestations and Bites",
+        "probability": 6.710000038146973
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 6.269999980926514
+      },
+      {
+        "class": "Lupus and other Connective Tissue diseases",
+        "probability": 5.5
+      }
+    ],
+    "timestamp": "2026-05-11T23:39:41.602416",
+    "image_path": "translated\\tmp_input_avatar.jpg",
+    "prediction_number": 1
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 7.119999885559082,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 7.119999885559082
+      },
+      {
+        "class": "Atopic Dermatitis Photos",
+        "probability": 7.039999961853027
+      },
+      {
+        "class": "Scabies Lyme Disease and other Infestations and Bites",
+        "probability": 6.710000038146973
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 6.269999980926514
+      },
+      {
+        "class": "Lupus and other Connective Tissue diseases",
+        "probability": 5.5
+      }
+    ],
+    "timestamp": "2026-05-11T23:42:15.459696",
+    "image_path": "translated\\tmp_input_avatar.jpg",
+    "prediction_number": 1
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 7.119999885559082,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 7.119999885559082
+      },
+      {
+        "class": "Atopic Dermatitis Photos",
+        "probability": 7.039999961853027
+      },
+      {
+        "class": "Scabies Lyme Disease and other Infestations and Bites",
+        "probability": 6.710000038146973
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 6.269999980926514
+      },
+      {
+        "class": "Lupus and other Connective Tissue diseases",
+        "probability": 5.5
+      }
+    ],
+    "timestamp": "2026-05-11T23:43:11.915459",
+    "image_path": "translated\\tmp_input_avatar.jpg",
+    "prediction_number": 2
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 7.179999828338623,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 7.179999828338623
+      },
+      {
+        "class": "Atopic Dermatitis Photos",
+        "probability": 6.75
+      },
+      {
+        "class": "Scabies Lyme Disease and other Infestations and Bites",
+        "probability": 6.71999979019165
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 6.329999923706055
+      },
+      {
+        "class": "Acne and Rosacea Photos",
+        "probability": 5.590000152587891
+      }
+    ],
+    "timestamp": "2026-05-11T23:47:24.961089",
+    "image_path": "translated\\tmp_input_avatar.jpg",
+    "prediction_number": 3
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 7.179999828338623,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 7.179999828338623
+      },
+      {
+        "class": "Atopic Dermatitis Photos",
+        "probability": 6.75
+      },
+      {
+        "class": "Scabies Lyme Disease and other Infestations and Bites",
+        "probability": 6.71999979019165
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 6.329999923706055
+      },
+      {
+        "class": "Acne and Rosacea Photos",
+        "probability": 5.590000152587891
+      }
+    ],
+    "timestamp": "2026-05-11T23:47:35.550013",
+    "image_path": "translated\\tmp_input_avatar.jpg",
+    "prediction_number": 4
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 7.179999828338623,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 7.179999828338623
+      },
+      {
+        "class": "Atopic Dermatitis Photos",
+        "probability": 6.75
+      },
+      {
+        "class": "Scabies Lyme Disease and other Infestations and Bites",
+        "probability": 6.71999979019165
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 6.329999923706055
+      },
+      {
+        "class": "Acne and Rosacea Photos",
+        "probability": 5.590000152587891
+      }
+    ],
+    "timestamp": "2026-05-11T23:48:00.613560",
+    "image_path": "translated\\tmp_input_avatar.jpg",
+    "prediction_number": 5
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 7.119999885559082,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 7.119999885559082
+      },
+      {
+        "class": "Atopic Dermatitis Photos",
+        "probability": 7.039999961853027
+      },
+      {
+        "class": "Scabies Lyme Disease and other Infestations and Bites",
+        "probability": 6.710000038146973
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 6.269999980926514
+      },
+      {
+        "class": "Lupus and other Connective Tissue diseases",
+        "probability": 5.5
+      }
+    ],
+    "timestamp": "2026-05-11T23:49:59.998987",
+    "image_path": "translated\\tmp_input_avatar.jpg",
+    "prediction_number": 6
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 7.179999828338623,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 7.179999828338623
+      },
+      {
+        "class": "Atopic Dermatitis Photos",
+        "probability": 6.75
+      },
+      {
+        "class": "Scabies Lyme Disease and other Infestations and Bites",
+        "probability": 6.71999979019165
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 6.329999923706055
+      },
+      {
+        "class": "Acne and Rosacea Photos",
+        "probability": 5.590000152587891
+      }
+    ],
+    "timestamp": "2026-05-11T23:50:12.820382",
+    "image_path": "translated\\tmp_input_avatar.jpg",
+    "prediction_number": 7
+  },
+  {
+    "predicted_class": "Atopic Dermatitis Photos",
+    "confidence": 6.800000190734863,
+    "top5": [
+      {
+        "class": "Atopic Dermatitis Photos",
+        "probability": 6.800000190734863
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 6.440000057220459
+      },
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 6.289999961853027
+      },
+      {
+        "class": "Scabies Lyme Disease and other Infestations and Bites",
+        "probability": 6.269999980926514
+      },
+      {
+        "class": "Acne and Rosacea Photos",
+        "probability": 4.920000076293945
+      }
+    ],
+    "timestamp": "2026-05-12T04:52:35.921121",
+    "image_path": "translated\\tmp_input_avatar.jpg",
+    "prediction_number": 1
+  },
+  {
+    "predicted_class": "Atopic Dermatitis Photos",
+    "confidence": 6.800000190734863,
+    "top5": [
+      {
+        "class": "Atopic Dermatitis Photos",
+        "probability": 6.800000190734863
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 6.440000057220459
+      },
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 6.289999961853027
+      },
+      {
+        "class": "Scabies Lyme Disease and other Infestations and Bites",
+        "probability": 6.269999980926514
+      },
+      {
+        "class": "Acne and Rosacea Photos",
+        "probability": 4.920000076293945
+      }
+    ],
+    "timestamp": "2026-05-12T04:52:39.910677",
+    "image_path": "translated\\tmp_input_avatar.jpg",
+    "prediction_number": 2
+  }
+]

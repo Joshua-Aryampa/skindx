@@ -1,0 +1,692 @@
+[
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "note": "",
+    "prediction_number": 1
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Vasculitis Photos",
+    "confidence": 100.0,
+    "note": "",
+    "prediction_number": 1
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Herpes HPV and other STDs Photos",
+    "confidence": 100.0,
+    "action": "corrected"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Scabies Lyme Disease and other Infestations and Bites",
+    "confidence": 100.0,
+    "action": "corrected"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\ARYAMPA JOSHUA\\Desktop\\Files\\Machine learning\\skindx\\demo\\tmp_input.jpg",
+    "model_prediction": "Atopic Dermatitis Photos",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 8.789999961853027,
+    "action": "corrected"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "translated\\tmp_input_avatar.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Seborrheic Keratoses and other Benign Tumors",
+    "confidence": 7.119999885559082,
+    "action": "corrected"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "translated\\tmp_input_avatar.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Seborrheic Keratoses and other Benign Tumors",
+    "confidence": 7.119999885559082,
+    "action": "corrected"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "translated\\tmp_input_avatar.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Seborrheic Keratoses and other Benign Tumors",
+    "confidence": 7.119999885559082,
+    "action": "corrected"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "translated\\tmp_input_avatar.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Seborrheic Keratoses and other Benign Tumors",
+    "confidence": 7.119999885559082,
+    "action": "corrected"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "translated\\tmp_input_avatar.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Seborrheic Keratoses and other Benign Tumors",
+    "confidence": 7.119999885559082,
+    "action": "corrected"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "translated\\tmp_input_avatar.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Seborrheic Keratoses and other Benign Tumors",
+    "confidence": 7.119999885559082,
+    "action": "corrected"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "translated\\tmp_input_avatar.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 7.119999885559082,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "translated\\tmp_input_avatar.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Seborrheic Keratoses and other Benign Tumors",
+    "confidence": 7.119999885559082,
+    "action": "corrected"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "translated\\tmp_input_avatar.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Seborrheic Keratoses and other Benign Tumors",
+    "confidence": 7.119999885559082,
+    "action": "corrected"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "translated\\tmp_input_avatar.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 7.179999828338623,
+    "action": "confirmed"
+  }
+]
