@@ -2608,5 +2608,730 @@
     "timestamp": "2026-05-12T04:52:39.910677",
     "image_path": "translated\\tmp_input_avatar.jpg",
     "prediction_number": 2
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 7.130000114440918,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 7.130000114440918
+      },
+      {
+        "class": "Atopic Dermatitis Photos",
+        "probability": 7.0
+      },
+      {
+        "class": "Scabies Lyme Disease and other Infestations and Bites",
+        "probability": 6.730000019073486
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 6.400000095367432
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 5.630000114440918
+      }
+    ],
+    "timestamp": "2026-05-17T09:50:15.836544",
+    "image_path": "translated\\tmp_input_avatar.jpg",
+    "prediction_number": 1
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 7.090000152587891,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 7.090000152587891
+      },
+      {
+        "class": "Scabies Lyme Disease and other Infestations and Bites",
+        "probability": 6.78000020980835
+      },
+      {
+        "class": "Atopic Dermatitis Photos",
+        "probability": 6.570000171661377
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 6.139999866485596
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 5.829999923706055
+      }
+    ],
+    "timestamp": "2026-05-17T10:43:49.419364",
+    "image_path": "translated\\woman_avatar_avatar.jpg",
+    "prediction_number": 1
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 7.289999961853027,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 7.289999961853027
+      },
+      {
+        "class": "Atopic Dermatitis Photos",
+        "probability": 6.989999771118164
+      },
+      {
+        "class": "Scabies Lyme Disease and other Infestations and Bites",
+        "probability": 6.739999771118164
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 6.409999847412109
+      },
+      {
+        "class": "Lupus and other Connective Tissue diseases",
+        "probability": 5.550000190734863
+      }
+    ],
+    "timestamp": "2026-05-17T10:55:28.702485",
+    "image_path": "translated\\patient_upload_avatar_avatar.jpg",
+    "prediction_number": 1
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 7.090000152587891,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 7.090000152587891
+      },
+      {
+        "class": "Scabies Lyme Disease and other Infestations and Bites",
+        "probability": 6.78000020980835
+      },
+      {
+        "class": "Atopic Dermatitis Photos",
+        "probability": 6.570000171661377
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 6.139999866485596
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 5.829999923706055
+      }
+    ],
+    "timestamp": "2026-05-17T10:56:27.560374",
+    "image_path": "translated\\woman_avatar_avatar.jpg",
+    "prediction_number": 2
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 7.289999961853027,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 7.289999961853027
+      },
+      {
+        "class": "Atopic Dermatitis Photos",
+        "probability": 6.989999771118164
+      },
+      {
+        "class": "Scabies Lyme Disease and other Infestations and Bites",
+        "probability": 6.739999771118164
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 6.409999847412109
+      },
+      {
+        "class": "Lupus and other Connective Tissue diseases",
+        "probability": 5.550000190734863
+      }
+    ],
+    "timestamp": "2026-05-17T11:02:59.857948",
+    "image_path": "translated\\patient_upload_avatar_avatar.jpg",
+    "prediction_number": 1
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 7.239999771118164,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 7.239999771118164
+      },
+      {
+        "class": "Atopic Dermatitis Photos",
+        "probability": 6.860000133514404
+      },
+      {
+        "class": "Scabies Lyme Disease and other Infestations and Bites",
+        "probability": 6.760000228881836
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 6.110000133514404
+      },
+      {
+        "class": "Acne and Rosacea Photos",
+        "probability": 5.639999866485596
+      }
+    ],
+    "timestamp": "2026-05-17T14:18:17.342208",
+    "image_path": "translated\\Psoriasis pictures Lichen Planus and related diseases_avatar_avatar.jpg",
+    "prediction_number": 1
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 7.289999961853027,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 7.289999961853027
+      },
+      {
+        "class": "Atopic Dermatitis Photos",
+        "probability": 6.940000057220459
+      },
+      {
+        "class": "Scabies Lyme Disease and other Infestations and Bites",
+        "probability": 6.670000076293945
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 6.239999771118164
+      },
+      {
+        "class": "Lupus and other Connective Tissue diseases",
+        "probability": 5.610000133514404
+      }
+    ],
+    "timestamp": "2026-05-17T14:19:26.903771",
+    "image_path": "translated\\Exanthems and Drug Eruptions_avatar_avatar.jpg",
+    "prediction_number": 2
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 7.139999866485596,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 7.139999866485596
+      },
+      {
+        "class": "Atopic Dermatitis Photos",
+        "probability": 6.789999961853027
+      },
+      {
+        "class": "Scabies Lyme Disease and other Infestations and Bites",
+        "probability": 6.769999980926514
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 6.340000152587891
+      },
+      {
+        "class": "Lupus and other Connective Tissue diseases",
+        "probability": 5.710000038146973
+      }
+    ],
+    "timestamp": "2026-05-17T14:27:21.274312",
+    "image_path": "translated\\Actinic Keratosis and other Malignant Lesions_avatar_avatar.jpg",
+    "prediction_number": 3
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 7.360000133514404,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 7.360000133514404
+      },
+      {
+        "class": "Atopic Dermatitis Photos",
+        "probability": 6.809999942779541
+      },
+      {
+        "class": "Scabies Lyme Disease and other Infestations and Bites",
+        "probability": 6.690000057220459
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 6.010000228881836
+      },
+      {
+        "class": "Lupus and other Connective Tissue diseases",
+        "probability": 5.800000190734863
+      }
+    ],
+    "timestamp": "2026-05-17T14:28:33.525132",
+    "image_path": "translated\\Herpes HPV and other STDs Photos_avatar_avatar.jpg",
+    "prediction_number": 4
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 6.860000133514404,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 6.860000133514404
+      },
+      {
+        "class": "Scabies Lyme Disease and other Infestations and Bites",
+        "probability": 6.809999942779541
+      },
+      {
+        "class": "Atopic Dermatitis Photos",
+        "probability": 6.670000076293945
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 6.079999923706055
+      },
+      {
+        "class": "Acne and Rosacea Photos",
+        "probability": 5.849999904632568
+      }
+    ],
+    "timestamp": "2026-05-17T14:29:31.334031",
+    "image_path": "translated\\Systemic Disease_avatar_avatar.jpg",
+    "prediction_number": 5
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 7.03000020980835,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 7.03000020980835
+      },
+      {
+        "class": "Atopic Dermatitis Photos",
+        "probability": 6.789999961853027
+      },
+      {
+        "class": "Scabies Lyme Disease and other Infestations and Bites",
+        "probability": 6.739999771118164
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 6.070000171661377
+      },
+      {
+        "class": "Lupus and other Connective Tissue diseases",
+        "probability": 5.900000095367432
+      }
+    ],
+    "timestamp": "2026-05-17T14:30:09.579978",
+    "image_path": "translated\\Light Diseases and Disorders of Pigmentation_avatar_avatar.jpg",
+    "prediction_number": 6
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 7.309999942779541,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 7.309999942779541
+      },
+      {
+        "class": "Atopic Dermatitis Photos",
+        "probability": 6.96999979019165
+      },
+      {
+        "class": "Scabies Lyme Disease and other Infestations and Bites",
+        "probability": 6.659999847412109
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 6.170000076293945
+      },
+      {
+        "class": "Lupus and other Connective Tissue diseases",
+        "probability": 5.599999904632568
+      }
+    ],
+    "timestamp": "2026-05-17T14:30:45.524365",
+    "image_path": "translated\\Scabies Lyme Disease and other Infestations and Bites_avatar_avatar.jpg",
+    "prediction_number": 7
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 7.039999961853027,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 7.039999961853027
+      },
+      {
+        "class": "Atopic Dermatitis Photos",
+        "probability": 6.789999961853027
+      },
+      {
+        "class": "Scabies Lyme Disease and other Infestations and Bites",
+        "probability": 6.710000038146973
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 6.050000190734863
+      },
+      {
+        "class": "Lupus and other Connective Tissue diseases",
+        "probability": 5.650000095367432
+      }
+    ],
+    "timestamp": "2026-05-17T14:31:27.917742",
+    "image_path": "translated\\Lupus and other Connective Tissue diseases_avatar_avatar.jpg",
+    "prediction_number": 8
+  },
+  {
+    "predicted_class": "Atopic Dermatitis Photos",
+    "confidence": 6.949999809265137,
+    "top5": [
+      {
+        "class": "Atopic Dermatitis Photos",
+        "probability": 6.949999809265137
+      },
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 6.909999847412109
+      },
+      {
+        "class": "Scabies Lyme Disease and other Infestations and Bites",
+        "probability": 6.71999979019165
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 5.960000038146973
+      },
+      {
+        "class": "Lupus and other Connective Tissue diseases",
+        "probability": 5.760000228881836
+      }
+    ],
+    "timestamp": "2026-05-17T14:32:03.475957",
+    "image_path": "translated\\Melanoma Skin Cancer Nevi and Moles_avatar_avatar.jpg",
+    "prediction_number": 9
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 7.46999979019165,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 7.46999979019165
+      },
+      {
+        "class": "Atopic Dermatitis Photos",
+        "probability": 7.070000171661377
+      },
+      {
+        "class": "Scabies Lyme Disease and other Infestations and Bites",
+        "probability": 6.619999885559082
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 6.119999885559082
+      },
+      {
+        "class": "Lupus and other Connective Tissue diseases",
+        "probability": 5.650000095367432
+      }
+    ],
+    "timestamp": "2026-05-17T14:32:46.372624",
+    "image_path": "translated\\Poison Ivy Photos and other Contact Dermatitis_avatar_avatar.jpg",
+    "prediction_number": 10
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 7.260000228881836,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 7.260000228881836
+      },
+      {
+        "class": "Scabies Lyme Disease and other Infestations and Bites",
+        "probability": 6.880000114440918
+      },
+      {
+        "class": "Atopic Dermatitis Photos",
+        "probability": 6.829999923706055
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 6.130000114440918
+      },
+      {
+        "class": "Acne and Rosacea Photos",
+        "probability": 5.760000228881836
+      }
+    ],
+    "timestamp": "2026-05-17T14:47:51.383392",
+    "image_path": "C:\\Users\\lenovo\\AppData\\Local\\Temp\\gradio\\60a9ab9e18de3af46566001d99acc04e15e6b445b2963b5f5db2d6d17058e9db\\Actinic Keratosis and other Malignant Lesions_avatar.jpg",
+    "prediction_number": 1
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 7.090000152587891,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 7.090000152587891
+      },
+      {
+        "class": "Atopic Dermatitis Photos",
+        "probability": 7.039999961853027
+      },
+      {
+        "class": "Scabies Lyme Disease and other Infestations and Bites",
+        "probability": 6.639999866485596
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 6.190000057220459
+      },
+      {
+        "class": "Lupus and other Connective Tissue diseases",
+        "probability": 5.639999866485596
+      }
+    ],
+    "timestamp": "2026-05-17T14:48:36.085379",
+    "image_path": "C:\\Users\\lenovo\\AppData\\Local\\Temp\\gradio\\4aa80f54ff24d71114581d1c0ef22bc431d9fd34080b6009e09cd48278456651\\Exanthems and Drug Eruptions_avatar.jpg",
+    "prediction_number": 2
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 7.340000152587891,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 7.340000152587891
+      },
+      {
+        "class": "Atopic Dermatitis Photos",
+        "probability": 6.889999866485596
+      },
+      {
+        "class": "Scabies Lyme Disease and other Infestations and Bites",
+        "probability": 6.699999809265137
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 6.070000171661377
+      },
+      {
+        "class": "Lupus and other Connective Tissue diseases",
+        "probability": 5.78000020980835
+      }
+    ],
+    "timestamp": "2026-05-17T14:49:14.394632",
+    "image_path": "C:\\Users\\lenovo\\AppData\\Local\\Temp\\gradio\\6f61b0c852c3c0a4a01d79bcb70b9827213a26f12a74dc8ed979f3b08564e34b\\Herpes HPV and other STDs Photos_avatar.jpg",
+    "prediction_number": 3
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 7.039999961853027,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 7.039999961853027
+      },
+      {
+        "class": "Atopic Dermatitis Photos",
+        "probability": 6.949999809265137
+      },
+      {
+        "class": "Scabies Lyme Disease and other Infestations and Bites",
+        "probability": 6.769999980926514
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 6.119999885559082
+      },
+      {
+        "class": "Lupus and other Connective Tissue diseases",
+        "probability": 5.869999885559082
+      }
+    ],
+    "timestamp": "2026-05-17T14:49:42.207900",
+    "image_path": "C:\\Users\\lenovo\\AppData\\Local\\Temp\\gradio\\8b0f86421f16879f168462fd9e5f8b00549c0982ee7fe37e94707390ad140b8c\\Light Diseases and Disorders of Pigmentation_avatar.jpg",
+    "prediction_number": 4
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 7.130000114440918,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 7.130000114440918
+      },
+      {
+        "class": "Atopic Dermatitis Photos",
+        "probability": 6.869999885559082
+      },
+      {
+        "class": "Scabies Lyme Disease and other Infestations and Bites",
+        "probability": 6.789999961853027
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 6.099999904632568
+      },
+      {
+        "class": "Lupus and other Connective Tissue diseases",
+        "probability": 5.619999885559082
+      }
+    ],
+    "timestamp": "2026-05-17T14:50:14.570194",
+    "image_path": "C:\\Users\\lenovo\\AppData\\Local\\Temp\\gradio\\85d56afb843fa616c12ca857102dcc07fe8ce86e8a8d3b97afd5d27cae3b6673\\Lupus and other Connective Tissue diseases_avatar.jpg",
+    "prediction_number": 5
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 7.039999961853027,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 7.039999961853027
+      },
+      {
+        "class": "Atopic Dermatitis Photos",
+        "probability": 6.949999809265137
+      },
+      {
+        "class": "Scabies Lyme Disease and other Infestations and Bites",
+        "probability": 6.670000076293945
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 6.179999828338623
+      },
+      {
+        "class": "Lupus and other Connective Tissue diseases",
+        "probability": 5.78000020980835
+      }
+    ],
+    "timestamp": "2026-05-17T14:50:45.691355",
+    "image_path": "C:\\Users\\lenovo\\AppData\\Local\\Temp\\gradio\\c38359650d501855da980938332ba68d0db66b950f1b40c14de22833f9ded4f8\\Melanoma Skin Cancer Nevi and Moles_avatar.jpg",
+    "prediction_number": 6
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 7.340000152587891,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 7.340000152587891
+      },
+      {
+        "class": "Atopic Dermatitis Photos",
+        "probability": 7.059999942779541
+      },
+      {
+        "class": "Scabies Lyme Disease and other Infestations and Bites",
+        "probability": 6.670000076293945
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 6.170000076293945
+      },
+      {
+        "class": "Lupus and other Connective Tissue diseases",
+        "probability": 5.599999904632568
+      }
+    ],
+    "timestamp": "2026-05-17T14:51:18.578099",
+    "image_path": "C:\\Users\\lenovo\\AppData\\Local\\Temp\\gradio\\4b738d94f83ba479691bfb3565bd7c1d44696d2f42d315e9fe6c2a9bfd46f6d6\\Poison Ivy Photos and other Contact Dermatitis_avatar.jpg",
+    "prediction_number": 7
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 7.21999979019165,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 7.21999979019165
+      },
+      {
+        "class": "Atopic Dermatitis Photos",
+        "probability": 6.929999828338623
+      },
+      {
+        "class": "Scabies Lyme Disease and other Infestations and Bites",
+        "probability": 6.820000171661377
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 6.010000228881836
+      },
+      {
+        "class": "Lupus and other Connective Tissue diseases",
+        "probability": 5.650000095367432
+      }
+    ],
+    "timestamp": "2026-05-17T14:51:53.115683",
+    "image_path": "C:\\Users\\lenovo\\AppData\\Local\\Temp\\gradio\\435186d6b85aad77061f56542aa73600e151e3fc274cf6a23ae2f04e8bd6cb92\\Psoriasis pictures Lichen Planus and related diseases_avatar.jpg",
+    "prediction_number": 8
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 7.25,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 7.25
+      },
+      {
+        "class": "Atopic Dermatitis Photos",
+        "probability": 7.019999980926514
+      },
+      {
+        "class": "Scabies Lyme Disease and other Infestations and Bites",
+        "probability": 6.670000076293945
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 6.159999847412109
+      },
+      {
+        "class": "Lupus and other Connective Tissue diseases",
+        "probability": 5.610000133514404
+      }
+    ],
+    "timestamp": "2026-05-17T14:52:17.083614",
+    "image_path": "C:\\Users\\lenovo\\AppData\\Local\\Temp\\gradio\\9a488bea0f601b5e23ac9d668b73a2eb47fe72906860f666adc73555eee59e45\\Scabies Lyme Disease and other Infestations and Bites_avatar.jpg",
+    "prediction_number": 9
+  },
+  {
+    "predicted_class": "Atopic Dermatitis Photos",
+    "confidence": 6.840000152587891,
+    "top5": [
+      {
+        "class": "Atopic Dermatitis Photos",
+        "probability": 6.840000152587891
+      },
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 6.829999923706055
+      },
+      {
+        "class": "Scabies Lyme Disease and other Infestations and Bites",
+        "probability": 6.769999980926514
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 6.159999847412109
+      },
+      {
+        "class": "Acne and Rosacea Photos",
+        "probability": 5.71999979019165
+      }
+    ],
+    "timestamp": "2026-05-17T14:52:46.630244",
+    "image_path": "C:\\Users\\lenovo\\AppData\\Local\\Temp\\gradio\\2e9a9e06b2f1bfe8ac9a558aec1fa60c88469800c8f554643036621dc99ef234\\Systemic Disease_avatar.jpg",
+    "prediction_number": 10
   }
 ]

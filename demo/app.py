@@ -33,6 +33,24 @@ print("Ready.\n")
 last_result = {}
 
 
+# ── Image Pre-processing ───────────────────────────────────────────────────
+
+def process_on_upload(image):
+    """Triggered immediately when a file is selected. Grafts skin onto avatar."""
+    if image is None:
+        return None
+    try:
+        # Use the translator to create the privacy avatar
+        # If the input is a path (filepath), translate it; if PIL, use translate_pil
+        if isinstance(image, str):
+            return client.translator.translate(image)
+        else:
+            return client.translator.translate_pil(image)
+    except Exception as e:
+        print(f"Grafting failed: {e}")
+        return image
+
+
 # ── Feedback helpers ───────────────────────────────────────────────────────
 
 def _save_and_send(payload: dict) -> str:
@@ -75,7 +93,6 @@ def on_confirm():
         gr.update(visible=False),                                # hide correction row
         gr.update(visible=False),                                # hide submit btn
         "",                                                      # clear feedback text
-        gr.update(value=None, visible=False),                    # hide cartoon
     )
 
 
@@ -114,16 +131,15 @@ def on_submit_correction(corrected_class: str):
         gr.update(visible=False),                                # hide correction row
         gr.update(visible=False),                                # hide submit btn
         "",                                                      # clear feedback text
-        gr.update(value=None, visible=False),                    # hide cartoon
     )
 
 
 # ── Inference ──────────────────────────────────────────────────────────────
 
-def run_inference(pil_image):
+def run_inference(image_path):
     global last_result
 
-    if pil_image is None:
+    if image_path is None:
         return (
             "*Upload an image and click Analyse.*",
             None,
@@ -133,17 +149,8 @@ def run_inference(pil_image):
             "",                         # feedback text
         )
 
-    tmp_path = str(Path(__file__).parent / "tmp_input.jpg")
-    pil_image.save(tmp_path)
-
-    # Translate raw image → cartoon before prediction
-    try:
-        cartoon_pil = client.translator.translate_pil(pil_image)
-    except Exception as e:
-        log.warning(f"Translation failed: {e}")
-        cartoon_pil = pil_image
-
-    result = client.run_prediction(tmp_path)
+    # Note: image_path here is already the path to the avatar because of the .upload event
+    result = client.run_prediction(image_path)
     last_result = result
 
     pred_class = result["predicted_class"]
@@ -193,7 +200,6 @@ def run_inference(pil_image):
         gr.update(visible=False),   # hide correction row
         gr.update(visible=False),   # hide submit button
         "",                         # clear old feedback
-        gr.update(value=cartoon_pil, visible=True),  # show cartoon
     )
 
 
@@ -214,9 +220,9 @@ with gr.Blocks(title="SkinDx — Dermatologist View") as demo:
 
         # ── Left: upload ───────────────────────────────────────────────
         with gr.Column(scale=1, min_width=300):
-            image_input = gr.Image(type="pil", label="Upload Skin Image", height=280)
+            image_input = gr.Image(type="filepath", label="Upload Skin Image", height=280)
             submit_btn  = gr.Button("🔍 Analyse", variant="primary", size="lg")
-            cartoon_out = gr.Image(label="🎨 Privacy Avatar (sent to classifier)", height=200, visible=False)
+            
             gr.HTML("""
                 <div style="background:#1e2533;border-radius:8px;padding:10px 12px;
                             margin-top:8px;font-size:0.78rem;color:#aaa;line-height:1.8;">
@@ -276,18 +282,25 @@ with gr.Blocks(title="SkinDx — Dermatologist View") as demo:
 
     # ── Events ─────────────────────────────────────────────────────────────
 
+    # 1. Functional Change: Automatically graft on upload
+    image_input.upload(
+        fn=process_on_upload,
+        inputs=[image_input],
+        outputs=[image_input]
+    )
+
     submit_btn.click(
         fn=run_inference,
         inputs=[image_input],
         outputs=[result_md, chart_plot, derm_panel,
-                 correction_row, submit_correction_btn, feedback_output, cartoon_out],
+                 correction_row, submit_correction_btn, feedback_output],
     )
 
     confirm_btn.click(
         fn=on_confirm,
         inputs=[],
         outputs=[image_input, result_md, chart_plot,
-                 derm_panel, correction_row, submit_correction_btn, feedback_output, cartoon_out],
+                 derm_panel, correction_row, submit_correction_btn, feedback_output],
     )
 
     correct_btn.click(
@@ -300,7 +313,7 @@ with gr.Blocks(title="SkinDx — Dermatologist View") as demo:
         fn=on_submit_correction,
         inputs=[corrected_class],
         outputs=[image_input, result_md, chart_plot,
-                 derm_panel, correction_row, submit_correction_btn, feedback_output, cartoon_out],
+                 derm_panel, correction_row, submit_correction_btn, feedback_output],
     )
 
 

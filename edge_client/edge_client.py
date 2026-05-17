@@ -32,7 +32,7 @@ from domain_translator import DomainTranslator
 from PIL import Image
 
 # ── Config ────────────────────────────────────────────────────────────────────
-SERVER_URL    = os.getenv("SERVER_URL",    "https://your-space.hf.space")
+SERVER_URL    = os.getenv("SERVER_URL",    "https://joshwonder-skindx-server.hf.space")
 CLIENT_ID     = os.getenv("CLIENT_ID",    "edge-device-01")
 MODEL_PATH    = Path(os.getenv("MODEL_PATH",   "./models/swin_skin.ptl"))
 WEIGHTS_PATH  = Path(os.getenv("WEIGHTS_PATH", "./models/local_weights.pth"))
@@ -264,13 +264,17 @@ class EdgeClient:
     def run_prediction(self, image_path: str) -> dict:
         self._maybe_reload_model()
 
-        # Translate raw image → cartoon (removes identity, preserves skin texture)
-        try:
-            translated_path = self.translator.translate(image_path)
-            log.info(f"Domain translation complete → {translated_path}")
-        except Exception as e:
-            log.warning(f"Domain translation failed ({e}) — using raw image")
+        # Logic Fix: Check if image is already an avatar to prevent double-translation
+        if "_avatar" in Path(image_path).name:
+            log.info("Image already translated. Proceeding to prediction.")
             translated_path = image_path
+        else:
+            try:
+                translated_path = self.translator.translate(image_path)
+                log.info(f"Domain translation complete → {translated_path}")
+            except Exception as e:
+                log.warning(f"Domain translation failed ({e}) — using raw image")
+                translated_path = image_path
 
         result = predict(self.model, translated_path)
         self.pred_count += 1

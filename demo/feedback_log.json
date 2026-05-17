@@ -688,5 +688,173 @@
     "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
     "confidence": 7.179999828338623,
     "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "translated\\patient_upload_avatar_avatar.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 7.289999961853027,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "translated\\Psoriasis pictures Lichen Planus and related diseases_avatar_avatar.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Psoriasis pictures Lichen Planus and related diseases",
+    "confidence": 7.239999771118164,
+    "action": "corrected"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "translated\\Exanthems and Drug Eruptions_avatar_avatar.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Exanthems and Drug Eruptions",
+    "confidence": 7.289999961853027,
+    "action": "corrected"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "translated\\Actinic Keratosis and other Malignant Lesions_avatar_avatar.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+    "confidence": 7.139999866485596,
+    "action": "corrected"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "translated\\Herpes HPV and other STDs Photos_avatar_avatar.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Herpes HPV and other STDs Photos",
+    "confidence": 7.360000133514404,
+    "action": "corrected"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "translated\\Systemic Disease_avatar_avatar.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Systemic Disease",
+    "confidence": 6.860000133514404,
+    "action": "corrected"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "translated\\Light Diseases and Disorders of Pigmentation_avatar_avatar.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Light Diseases and Disorders of Pigmentation",
+    "confidence": 7.03000020980835,
+    "action": "corrected"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "translated\\Scabies Lyme Disease and other Infestations and Bites_avatar_avatar.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Scabies Lyme Disease and other Infestations and Bites",
+    "confidence": 7.309999942779541,
+    "action": "corrected"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "translated\\Lupus and other Connective Tissue diseases_avatar_avatar.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Lupus and other Connective Tissue diseases",
+    "confidence": 7.039999961853027,
+    "action": "corrected"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "translated\\Melanoma Skin Cancer Nevi and Moles_avatar_avatar.jpg",
+    "model_prediction": "Atopic Dermatitis Photos",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 6.949999809265137,
+    "action": "corrected"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "translated\\Poison Ivy Photos and other Contact Dermatitis_avatar_avatar.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Poison Ivy Photos and other Contact Dermatitis",
+    "confidence": 7.46999979019165,
+    "action": "corrected"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\lenovo\\AppData\\Local\\Temp\\gradio\\60a9ab9e18de3af46566001d99acc04e15e6b445b2963b5f5db2d6d17058e9db\\Actinic Keratosis and other Malignant Lesions_avatar.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Acne and Rosacea Photos",
+    "confidence": 7.260000228881836,
+    "action": "corrected"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\lenovo\\AppData\\Local\\Temp\\gradio\\4aa80f54ff24d71114581d1c0ef22bc431d9fd34080b6009e09cd48278456651\\Exanthems and Drug Eruptions_avatar.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Exanthems and Drug Eruptions",
+    "confidence": 7.090000152587891,
+    "action": "corrected"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\lenovo\\AppData\\Local\\Temp\\gradio\\6f61b0c852c3c0a4a01d79bcb70b9827213a26f12a74dc8ed979f3b08564e34b\\Herpes HPV and other STDs Photos_avatar.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Herpes HPV and other STDs Photos",
+    "confidence": 7.340000152587891,
+    "action": "corrected"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\lenovo\\AppData\\Local\\Temp\\gradio\\8b0f86421f16879f168462fd9e5f8b00549c0982ee7fe37e94707390ad140b8c\\Light Diseases and Disorders of Pigmentation_avatar.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Light Diseases and Disorders of Pigmentation",
+    "confidence": 7.039999961853027,
+    "action": "corrected"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\lenovo\\AppData\\Local\\Temp\\gradio\\85d56afb843fa616c12ca857102dcc07fe8ce86e8a8d3b97afd5d27cae3b6673\\Lupus and other Connective Tissue diseases_avatar.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Lupus and other Connective Tissue diseases",
+    "confidence": 7.130000114440918,
+    "action": "corrected"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\lenovo\\AppData\\Local\\Temp\\gradio\\c38359650d501855da980938332ba68d0db66b950f1b40c14de22833f9ded4f8\\Melanoma Skin Cancer Nevi and Moles_avatar.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 7.039999961853027,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\lenovo\\AppData\\Local\\Temp\\gradio\\4b738d94f83ba479691bfb3565bd7c1d44696d2f42d315e9fe6c2a9bfd46f6d6\\Poison Ivy Photos and other Contact Dermatitis_avatar.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Poison Ivy Photos and other Contact Dermatitis",
+    "confidence": 7.340000152587891,
+    "action": "corrected"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\lenovo\\AppData\\Local\\Temp\\gradio\\435186d6b85aad77061f56542aa73600e151e3fc274cf6a23ae2f04e8bd6cb92\\Psoriasis pictures Lichen Planus and related diseases_avatar.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Psoriasis pictures Lichen Planus and related diseases",
+    "confidence": 7.21999979019165,
+    "action": "corrected"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\lenovo\\AppData\\Local\\Temp\\gradio\\9a488bea0f601b5e23ac9d668b73a2eb47fe72906860f666adc73555eee59e45\\Scabies Lyme Disease and other Infestations and Bites_avatar.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Scabies Lyme Disease and other Infestations and Bites",
+    "confidence": 7.25,
+    "action": "corrected"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\lenovo\\AppData\\Local\\Temp\\gradio\\2e9a9e06b2f1bfe8ac9a558aec1fa60c88469800c8f554643036621dc99ef234\\Systemic Disease_avatar.jpg",
+    "model_prediction": "Atopic Dermatitis Photos",
+    "confirmed_class": "Systemic Disease",
+    "confidence": 6.840000152587891,
+    "action": "corrected"
   }
 ]
