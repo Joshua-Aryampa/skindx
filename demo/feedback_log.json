@@ -856,5 +856,85 @@
     "confirmed_class": "Systemic Disease",
     "confidence": 6.840000152587891,
     "action": "corrected"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\lenovo\\AppData\\Local\\Temp\\gradio\\254eb157f109ba8410b58a87c3bb71e97bb24a3aaead726acebf36ca7d6f31f5\\acne_avatar.jpg",
+    "model_prediction": "Lupus and other Connective Tissue diseases",
+    "confirmed_class": "Acne and Rosacea Photos",
+    "confidence": 83.44000244140625,
+    "action": "corrected"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\lenovo\\AppData\\Local\\Temp\\gradio\\b0c79fe119d580a5221ddebd66d0f37c8a7f9eebd8da8650852b5ac329cf3181\\bolus.jpg",
+    "model_prediction": "Vasculitis Photos",
+    "confirmed_class": "Bullous Disease Photos",
+    "confidence": 99.94999694824219,
+    "action": "corrected"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\lenovo\\AppData\\Local\\Temp\\gradio\\d2c94c9f9215fefbf0c568494bf92cd7199946dd8c0c30a95bef1c200e08202e\\bolus1.png",
+    "model_prediction": "Warts Molluscum and other Viral Infections",
+    "confirmed_class": "Bullous Disease Photos",
+    "confidence": 98.5,
+    "action": "corrected"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\lenovo\\AppData\\Local\\Temp\\gradio\\3e586e42ef13f7e17493fe576bc1810a76cdcf8ed8f73ef5dd6c1694dbecd621\\hair loss.jpg",
+    "model_prediction": "Hair Loss Photos Alopecia and other Hair Diseases",
+    "confirmed_class": "Hair Loss Photos Alopecia and other Hair Diseases",
+    "confidence": 35.29999923706055,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\lenovo\\AppData\\Local\\Temp\\gradio\\efa47ac8906035fa1a9c8f19595e277d56dea239a5e8e2d941a64a3732291a96\\herpes.jpg",
+    "model_prediction": "Warts Molluscum and other Viral Infections",
+    "confirmed_class": "Herpes HPV and other STDs Photos",
+    "confidence": 100.0,
+    "action": "corrected"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\lenovo\\AppData\\Local\\Temp\\gradio\\f7c104c1b23254101f6f7bb854b1d2730f58bc9b484f482082ef0fa7c829be0a\\lupus_avatar.jpg",
+    "model_prediction": "Atopic Dermatitis Photos",
+    "confirmed_class": "Lupus and other Connective Tissue diseases",
+    "confidence": 71.29000091552734,
+    "action": "corrected"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\lenovo\\AppData\\Local\\Temp\\gradio\\c38359650d501855da980938332ba68d0db66b950f1b40c14de22833f9ded4f8\\Melanoma Skin Cancer Nevi and Moles_avatar.jpg",
+    "model_prediction": "Warts Molluscum and other Viral Infections",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 47.220001220703125,
+    "action": "corrected"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\lenovo\\AppData\\Local\\Temp\\gradio\\2e5cc906a0a0d680b1dd6c62913112d99f6d356dce9ed57c2be5f6c156bae8e8\\melanoma.jpg",
+    "model_prediction": "Melanoma Skin Cancer Nevi and Moles",
+    "confirmed_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 72.13999938964844,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\lenovo\\AppData\\Local\\Temp\\gradio\\205c9335ba0ef531788763aeaefaafd270081c7398a8b72566580435efd934a9\\psorias.jpg",
+    "model_prediction": "Psoriasis pictures Lichen Planus and related diseases",
+    "confirmed_class": "Psoriasis pictures Lichen Planus and related diseases",
+    "confidence": 100.0,
+    "action": "confirmed"
+  },
+  {
+    "client_id": "edge-device-01",
+    "image_path": "C:\\Users\\lenovo\\AppData\\Local\\Temp\\gradio\\45565ea37170a75d4dbdbfeddd1cbf2175787c9d4ce9ee946e133a456f2374ac\\scabies.png",
+    "model_prediction": "Warts Molluscum and other Viral Infections",
+    "confirmed_class": "Scabies Lyme Disease and other Infestations and Bites",
+    "confidence": 99.83000183105469,
+    "action": "corrected"
   }
 ]

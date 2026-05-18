@@ -3333,5 +3333,469 @@
     "timestamp": "2026-05-17T14:52:46.630244",
     "image_path": "C:\\Users\\lenovo\\AppData\\Local\\Temp\\gradio\\2e9a9e06b2f1bfe8ac9a558aec1fa60c88469800c8f554643036621dc99ef234\\Systemic Disease_avatar.jpg",
     "prediction_number": 10
+  },
+  {
+    "predicted_class": "Psoriasis pictures Lichen Planus and related diseases",
+    "confidence": 90.88999938964844,
+    "top5": [
+      {
+        "class": "Psoriasis pictures Lichen Planus and related diseases",
+        "probability": 90.88999938964844
+      },
+      {
+        "class": "Atopic Dermatitis Photos",
+        "probability": 7.340000152587891
+      },
+      {
+        "class": "Acne and Rosacea Photos",
+        "probability": 0.9900000095367432
+      },
+      {
+        "class": "Lupus and other Connective Tissue diseases",
+        "probability": 0.5199999809265137
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.20000000298023224
+      }
+    ],
+    "timestamp": "2026-05-18T10:39:43.658064",
+    "image_path": "C:\\Users\\lenovo\\AppData\\Local\\Temp\\gradio\\60a9ab9e18de3af46566001d99acc04e15e6b445b2963b5f5db2d6d17058e9db\\Actinic Keratosis and other Malignant Lesions_avatar.jpg",
+    "prediction_number": 1
+  },
+  {
+    "predicted_class": "Warts Molluscum and other Viral Infections",
+    "confidence": 47.220001220703125,
+    "top5": [
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 47.220001220703125
+      },
+      {
+        "class": "Atopic Dermatitis Photos",
+        "probability": 29.84000015258789
+      },
+      {
+        "class": "Psoriasis pictures Lichen Planus and related diseases",
+        "probability": 18.139999389648438
+      },
+      {
+        "class": "Acne and Rosacea Photos",
+        "probability": 3.9100000858306885
+      },
+      {
+        "class": "Systemic Disease",
+        "probability": 0.3499999940395355
+      }
+    ],
+    "timestamp": "2026-05-18T10:40:26.672247",
+    "image_path": "C:\\Users\\lenovo\\AppData\\Local\\Temp\\gradio\\c38359650d501855da980938332ba68d0db66b950f1b40c14de22833f9ded4f8\\Melanoma Skin Cancer Nevi and Moles_avatar.jpg",
+    "prediction_number": 2
+  },
+  {
+    "predicted_class": "Atopic Dermatitis Photos",
+    "confidence": 91.80999755859375,
+    "top5": [
+      {
+        "class": "Atopic Dermatitis Photos",
+        "probability": 91.80999755859375
+      },
+      {
+        "class": "Psoriasis pictures Lichen Planus and related diseases",
+        "probability": 7.809999942779541
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 0.3100000023841858
+      },
+      {
+        "class": "Acne and Rosacea Photos",
+        "probability": 0.03999999910593033
+      },
+      {
+        "class": "Herpes HPV and other STDs Photos",
+        "probability": 0.009999999776482582
+      }
+    ],
+    "timestamp": "2026-05-18T10:41:59.082071",
+    "image_path": "C:\\Users\\lenovo\\AppData\\Local\\Temp\\gradio\\4b738d94f83ba479691bfb3565bd7c1d44696d2f42d315e9fe6c2a9bfd46f6d6\\Poison Ivy Photos and other Contact Dermatitis_avatar.jpg",
+    "prediction_number": 3
+  },
+  {
+    "predicted_class": "Psoriasis pictures Lichen Planus and related diseases",
+    "confidence": 67.18000030517578,
+    "top5": [
+      {
+        "class": "Psoriasis pictures Lichen Planus and related diseases",
+        "probability": 67.18000030517578
+      },
+      {
+        "class": "Systemic Disease",
+        "probability": 27.979999542236328
+      },
+      {
+        "class": "Acne and Rosacea Photos",
+        "probability": 3.430000066757202
+      },
+      {
+        "class": "Hair Loss Photos Alopecia and other Hair Diseases",
+        "probability": 0.6499999761581421
+      },
+      {
+        "class": "Nail Fungus and other Nail Disease",
+        "probability": 0.4099999964237213
+      }
+    ],
+    "timestamp": "2026-05-18T10:43:02.208036",
+    "image_path": "C:\\Users\\lenovo\\AppData\\Local\\Temp\\gradio\\27ae1019c3097551535045131a7fe848974baa83fa878577f348dd3ad0c1264e\\Nail Fungus and other Nail Disease.png",
+    "prediction_number": 4
+  },
+  {
+    "predicted_class": "Lupus and other Connective Tissue diseases",
+    "confidence": 54.689998626708984,
+    "top5": [
+      {
+        "class": "Lupus and other Connective Tissue diseases",
+        "probability": 54.689998626708984
+      },
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 33.56999969482422
+      },
+      {
+        "class": "Psoriasis pictures Lichen Planus and related diseases",
+        "probability": 6.46999979019165
+      },
+      {
+        "class": "Atopic Dermatitis Photos",
+        "probability": 2.9000000953674316
+      },
+      {
+        "class": "Acne and Rosacea Photos",
+        "probability": 1.399999976158142
+      }
+    ],
+    "timestamp": "2026-05-18T10:44:22.331687",
+    "image_path": "C:\\Users\\lenovo\\AppData\\Local\\Temp\\gradio\\f161f77411747c29c34331fadfa4251455b948f75d26623df651beda65f84a49\\Bullous Disease_avatar.jpg",
+    "prediction_number": 5
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 100.0
+      },
+      {
+        "class": "Seborrheic Keratoses and other Benign Tumors",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Systemic Disease",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-18T10:59:46.239285",
+    "image_path": "C:\\Users\\lenovo\\AppData\\Local\\Temp\\gradio\\073c18c89d6fe332a2b1f1511238929de61975e52ff025a1811b5900c91fffa5\\detecting-skin-cancer.jpg",
+    "prediction_number": 6
+  },
+  {
+    "predicted_class": "Lupus and other Connective Tissue diseases",
+    "confidence": 83.44000244140625,
+    "top5": [
+      {
+        "class": "Lupus and other Connective Tissue diseases",
+        "probability": 83.44000244140625
+      },
+      {
+        "class": "Atopic Dermatitis Photos",
+        "probability": 14.140000343322754
+      },
+      {
+        "class": "Acne and Rosacea Photos",
+        "probability": 0.5799999833106995
+      },
+      {
+        "class": "Nail Fungus and other Nail Disease",
+        "probability": 0.38999998569488525
+      },
+      {
+        "class": "Exanthems and Drug Eruptions",
+        "probability": 0.3100000023841858
+      }
+    ],
+    "timestamp": "2026-05-18T13:58:44.759146",
+    "image_path": "C:\\Users\\lenovo\\AppData\\Local\\Temp\\gradio\\254eb157f109ba8410b58a87c3bb71e97bb24a3aaead726acebf36ca7d6f31f5\\acne_avatar.jpg",
+    "prediction_number": 1
+  },
+  {
+    "predicted_class": "Vasculitis Photos",
+    "confidence": 99.94999694824219,
+    "top5": [
+      {
+        "class": "Vasculitis Photos",
+        "probability": 99.94999694824219
+      },
+      {
+        "class": "Bullous Disease Photos",
+        "probability": 0.05000000074505806
+      },
+      {
+        "class": "Poison Ivy Photos and other Contact Dermatitis",
+        "probability": 0.0
+      },
+      {
+        "class": "Scabies Lyme Disease and other Infestations and Bites",
+        "probability": 0.0
+      },
+      {
+        "class": "Psoriasis pictures Lichen Planus and related diseases",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-18T13:59:52.051103",
+    "image_path": "C:\\Users\\lenovo\\AppData\\Local\\Temp\\gradio\\b0c79fe119d580a5221ddebd66d0f37c8a7f9eebd8da8650852b5ac329cf3181\\bolus.jpg",
+    "prediction_number": 2
+  },
+  {
+    "predicted_class": "Warts Molluscum and other Viral Infections",
+    "confidence": 98.5,
+    "top5": [
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 98.5
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 1.0299999713897705
+      },
+      {
+        "class": "Psoriasis pictures Lichen Planus and related diseases",
+        "probability": 0.46000000834465027
+      },
+      {
+        "class": "Nail Fungus and other Nail Disease",
+        "probability": 0.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-18T14:00:27.356024",
+    "image_path": "C:\\Users\\lenovo\\AppData\\Local\\Temp\\gradio\\d2c94c9f9215fefbf0c568494bf92cd7199946dd8c0c30a95bef1c200e08202e\\bolus1.png",
+    "prediction_number": 3
+  },
+  {
+    "predicted_class": "Hair Loss Photos Alopecia and other Hair Diseases",
+    "confidence": 35.29999923706055,
+    "top5": [
+      {
+        "class": "Hair Loss Photos Alopecia and other Hair Diseases",
+        "probability": 35.29999923706055
+      },
+      {
+        "class": "Systemic Disease",
+        "probability": 34.34000015258789
+      },
+      {
+        "class": "Nail Fungus and other Nail Disease",
+        "probability": 27.8700008392334
+      },
+      {
+        "class": "Tinea Ringworm Candidiasis and other Fungal Infections",
+        "probability": 2.2300000190734863
+      },
+      {
+        "class": "Psoriasis pictures Lichen Planus and related diseases",
+        "probability": 0.1599999964237213
+      }
+    ],
+    "timestamp": "2026-05-18T14:01:25.808111",
+    "image_path": "C:\\Users\\lenovo\\AppData\\Local\\Temp\\gradio\\3e586e42ef13f7e17493fe576bc1810a76cdcf8ed8f73ef5dd6c1694dbecd621\\hair loss.jpg",
+    "prediction_number": 4
+  },
+  {
+    "predicted_class": "Warts Molluscum and other Viral Infections",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 100.0
+      },
+      {
+        "class": "Systemic Disease",
+        "probability": 0.0
+      },
+      {
+        "class": "Cellulitis Impetigo and other Bacterial Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Tinea Ringworm Candidiasis and other Fungal Infections",
+        "probability": 0.0
+      },
+      {
+        "class": "Herpes HPV and other STDs Photos",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-18T14:01:47.458983",
+    "image_path": "C:\\Users\\lenovo\\AppData\\Local\\Temp\\gradio\\efa47ac8906035fa1a9c8f19595e277d56dea239a5e8e2d941a64a3732291a96\\herpes.jpg",
+    "prediction_number": 5
+  },
+  {
+    "predicted_class": "Atopic Dermatitis Photos",
+    "confidence": 71.29000091552734,
+    "top5": [
+      {
+        "class": "Atopic Dermatitis Photos",
+        "probability": 71.29000091552734
+      },
+      {
+        "class": "Lupus and other Connective Tissue diseases",
+        "probability": 21.709999084472656
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 4.46999979019165
+      },
+      {
+        "class": "Acne and Rosacea Photos",
+        "probability": 1.409999966621399
+      },
+      {
+        "class": "Nail Fungus and other Nail Disease",
+        "probability": 0.6899999976158142
+      }
+    ],
+    "timestamp": "2026-05-18T14:02:29.722669",
+    "image_path": "C:\\Users\\lenovo\\AppData\\Local\\Temp\\gradio\\f7c104c1b23254101f6f7bb854b1d2730f58bc9b484f482082ef0fa7c829be0a\\lupus_avatar.jpg",
+    "prediction_number": 6
+  },
+  {
+    "predicted_class": "Warts Molluscum and other Viral Infections",
+    "confidence": 47.220001220703125,
+    "top5": [
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 47.220001220703125
+      },
+      {
+        "class": "Atopic Dermatitis Photos",
+        "probability": 29.84000015258789
+      },
+      {
+        "class": "Psoriasis pictures Lichen Planus and related diseases",
+        "probability": 18.139999389648438
+      },
+      {
+        "class": "Acne and Rosacea Photos",
+        "probability": 3.9100000858306885
+      },
+      {
+        "class": "Systemic Disease",
+        "probability": 0.3499999940395355
+      }
+    ],
+    "timestamp": "2026-05-18T14:03:34.020289",
+    "image_path": "C:\\Users\\lenovo\\AppData\\Local\\Temp\\gradio\\c38359650d501855da980938332ba68d0db66b950f1b40c14de22833f9ded4f8\\Melanoma Skin Cancer Nevi and Moles_avatar.jpg",
+    "prediction_number": 7
+  },
+  {
+    "predicted_class": "Melanoma Skin Cancer Nevi and Moles",
+    "confidence": 72.13999938964844,
+    "top5": [
+      {
+        "class": "Melanoma Skin Cancer Nevi and Moles",
+        "probability": 72.13999938964844
+      },
+      {
+        "class": "Seborrheic Keratoses and other Benign Tumors",
+        "probability": 27.780000686645508
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.07999999821186066
+      },
+      {
+        "class": "Nail Fungus and other Nail Disease",
+        "probability": 0.0
+      },
+      {
+        "class": "Light Diseases and Disorders of Pigmentation",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-18T14:04:06.677428",
+    "image_path": "C:\\Users\\lenovo\\AppData\\Local\\Temp\\gradio\\2e5cc906a0a0d680b1dd6c62913112d99f6d356dce9ed57c2be5f6c156bae8e8\\melanoma.jpg",
+    "prediction_number": 8
+  },
+  {
+    "predicted_class": "Psoriasis pictures Lichen Planus and related diseases",
+    "confidence": 100.0,
+    "top5": [
+      {
+        "class": "Psoriasis pictures Lichen Planus and related diseases",
+        "probability": 100.0
+      },
+      {
+        "class": "Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions",
+        "probability": 0.0
+      },
+      {
+        "class": "Eczema Photos",
+        "probability": 0.0
+      },
+      {
+        "class": "Exanthems and Drug Eruptions",
+        "probability": 0.0
+      },
+      {
+        "class": "Tinea Ringworm Candidiasis and other Fungal Infections",
+        "probability": 0.0
+      }
+    ],
+    "timestamp": "2026-05-18T14:04:30.972462",
+    "image_path": "C:\\Users\\lenovo\\AppData\\Local\\Temp\\gradio\\205c9335ba0ef531788763aeaefaafd270081c7398a8b72566580435efd934a9\\psorias.jpg",
+    "prediction_number": 9
+  },
+  {
+    "predicted_class": "Warts Molluscum and other Viral Infections",
+    "confidence": 99.83000183105469,
+    "top5": [
+      {
+        "class": "Warts Molluscum and other Viral Infections",
+        "probability": 99.83000183105469
+      },
+      {
+        "class": "Atopic Dermatitis Photos",
+        "probability": 0.05000000074505806
+      },
+      {
+        "class": "Vasculitis Photos",
+        "probability": 0.05000000074505806
+      },
+      {
+        "class": "Acne and Rosacea Photos",
+        "probability": 0.019999999552965164
+      },
+      {
+        "class": "Tinea Ringworm Candidiasis and other Fungal Infections",
+        "probability": 0.009999999776482582
+      }
+    ],
+    "timestamp": "2026-05-18T14:04:56.464051",
+    "image_path": "C:\\Users\\lenovo\\AppData\\Local\\Temp\\gradio\\45565ea37170a75d4dbdbfeddd1cbf2175787c9d4ce9ee946e133a456f2374ac\\scabies.png",
+    "prediction_number": 10
   }
 ]
